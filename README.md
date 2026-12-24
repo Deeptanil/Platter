@@ -1,4 +1,4 @@
-# Platter 🍽️
+![Platter](.github/social-preview.png)
 
 A modern, fluid food delivery mobile application built with React Native and Expo.
 
